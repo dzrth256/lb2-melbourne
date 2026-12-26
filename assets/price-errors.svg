@@ -1,0 +1,34 @@
+<svg width="940" height="372" viewBox="0 0 940 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Як змінилася похибка в різних цінових групах</title>
+<desc id="desc">Середня абсолютна похибка в AUD на тестовій вибірці. Межі цінових груп визначено за квартилями навчальної вибірки.</desc>
+<rect width="940" height="372" rx="20" fill="#f7f7ff"/>
+<g font-family="Arial, Liberation Sans, sans-serif" fill="#34295c">
+<text x="30" y="41" font-size="23" font-weight="700">Похибка за ціною житла</text>
+<text x="909" y="40" font-size="17" text-anchor="end" fill="#575570">MAE на тесті, AUD</text>
+<g font-size="16" fill="#514f68">
+<text x="30" y="83">Ціна, тис. AUD</text>
+<rect x="259" y="70" width="13" height="13" rx="3" fill="#9584cc"/><text x="281" y="82">Початковий ліс</text>
+<rect x="451" y="70" width="13" height="13" rx="3" fill="#228072"/><text x="473" y="82">Фінальна модель</text>
+<text x="908" y="82" text-anchor="end">Зміна MAE</text>
+</g>
+<path d="M30 100H910" stroke="#d7d6ed"/>
+<text x="30" y="141" font-size="18" font-weight="700">До 650</text>
+<rect x="205" y="116" width="128.80" height="14" rx="4" fill="#9584cc"/><text x="343.80" y="129" font-size="16" fill="#34304c">91 997</text>
+<rect x="205" y="140" width="98.91" height="14" rx="4" fill="#228072"/><text x="313.91" y="153" font-size="16" fill="#34304c">70 649</text>
+<text x="908" y="142" font-size="20" text-anchor="end" fill="#14675b" font-weight="700">−23.2%</text>
+<path d="M30 167H910" stroke="#e5e4f3"/>
+<text x="30" y="205" font-size="18" font-weight="700">650 - 910</text>
+<rect x="205" y="180" width="186.06" height="14" rx="4" fill="#9584cc"/><text x="401.06" y="193" font-size="16" fill="#34304c">132 898</text>
+<rect x="205" y="204" width="145.29" height="14" rx="4" fill="#228072"/><text x="360.29" y="217" font-size="16" fill="#34304c">103 777</text>
+<text x="908" y="206" font-size="20" text-anchor="end" fill="#14675b" font-weight="700">−21.9%</text>
+<path d="M30 231H910" stroke="#e5e4f3"/>
+<text x="30" y="269" font-size="18" font-weight="700">910 - 1 336</text>
+<rect x="205" y="244" width="237.43" height="14" rx="4" fill="#9584cc"/><text x="452.43" y="257" font-size="16" fill="#34304c">169 591</text>
+<rect x="205" y="268" width="197.70" height="14" rx="4" fill="#228072"/><text x="412.70" y="281" font-size="16" fill="#34304c">141 211</text>
+<text x="908" y="270" font-size="20" text-anchor="end" fill="#14675b" font-weight="700">−16.7%</text>
+<path d="M30 295H910" stroke="#e5e4f3"/>
+<text x="30" y="333" font-size="18" font-weight="700">Понад 1 336</text>
+<rect x="205" y="308" width="478.18" height="14" rx="4" fill="#9584cc"/><text x="693.18" y="321" font-size="16" fill="#34304c">341 554</text>
+<rect x="205" y="332" width="409.99" height="14" rx="4" fill="#228072"/><text x="624.99" y="345" font-size="16" fill="#34304c">292 850</text>
+<text x="908" y="334" font-size="20" text-anchor="end" fill="#14675b" font-weight="700">−14.3%</text>
+</g></svg>
